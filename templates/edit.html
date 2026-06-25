@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Patient</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container mt-5">
+
+        <h2>Edit Patient</h2>
+
+        <div class="card p-4">
+
+            <form method="POST">
+
+                <div class="mb-3">
+                    <label>Full Name</label>
+                    <input type="text"
+                           name="fullname"
+                           class="form-control"
+                           value="{{ patient[1] }}">
+                </div>
+
+                <div class="mb-3">
+                    <label>Date of Birth</label>
+                    <input type="date"
+                           name="dob"
+                           class="form-control"
+                           value="{{ patient[2] }}">
+                </div>
+
+                <div class="mb-3">
+                    <label>Email</label>
+                    <input type="email"
+                           name="email"
+                           class="form-control"
+                           value="{{ patient[3] }}">
+                </div>
+
+                <div class="mb-3">
+                    <label>Glucose</label>
+                    <input type="number"
+                           step="any"
+                           name="glucose"
+                           class="form-control"
+                           value="{{ patient[4] }}">
+                </div>
+
+                <div class="mb-3">
+                    <label>Haemoglobin</label>
+                    <input type="number"
+                           step="any"
+                           name="haemoglobin"
+                           class="form-control"
+                           value="{{ patient[5] }}">
+                </div>
+
+                <div class="mb-3">
+                    <label>Cholesterol</label>
+                    <input type="number"
+                           step="any"
+                           name="cholesterol"
+                           class="form-control"
+                           value="{{ patient[6] }}">
+                </div>
+
+                <button class="btn btn-success">
+                    Update Patient
+                </button>
+
+                <a href="/" class="btn btn-secondary">
+                    Back
+                </a>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
